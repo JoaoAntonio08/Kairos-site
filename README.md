@@ -212,4 +212,6 @@ Detalhes das notas completas em [Releases](../../releases).
 
 © Kairós Interactive. Todos os direitos reservados.
 
-O código-fonte está público para consulta, mas **não há licença de uso**: sem autorização, ele não pode ser copiado, modificado ou redistribuído. Textos, nomes, logo, vídeos e imagens dos projetos são parte da obra autoral da Kairós. Os visuais são ilustrações conceituais, não capturas de produtos.
+O código está público para consulta e para receber contribuições, mas não é de código aberto. Você pode ver os arquivos e mandar sugestões e melhorias por Issues ou Pull Requests. Usar o código em outro projeto, copiar, redistribuir, hospedar ou vender o site, no todo ou em parte, não é permitido sem autorização. Textos, nomes, logo, vídeos e imagens dos projetos são parte da obra autoral da Kairós; os visuais são ilustrações conceituais, não capturas de produtos.
+
+Os termos completos estão em [LICENSE](LICENSE).
